@@ -1,0 +1,6 @@
+email,name,company,role
+alice.johnson@example.com,Alice,Northstar Tech,Product Lead
+bob.smith@example.com,Bob,Summit Cloud,Engineering Manager
+carol.patel@example.com,Carol,Apex Analytics,Data Scientist
+david.lee@example.com,David,Horizon Labs,Operations Director
+invalid-email-sample,Eve,Test Corp,QA Engineer

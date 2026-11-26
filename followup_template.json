@@ -1,0 +1,6 @@
+{
+  "name": "Quick Follow-Up",
+  "subject": "Following up with {{company}} — {{name}}",
+  "is_html": false,
+  "body": "Hi {{name}},\n\nI wanted to follow up regarding our upcoming collaboration with {{company}}.\nAs {{role}}, your feedback would be hugely valuable to us.\n\nLet me know a good time to connect this week.\n\nBest regards,\nAutomation Team"
+}

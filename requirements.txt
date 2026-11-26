@@ -1,0 +1,6 @@
+# Runtime dependencies: none — this project uses only the Python standard library.
+#
+# Optional development tools (install with `pip install -e ".[dev]"`):
+#   mypy>=1.8
+#   ruff>=0.3
+#   pytest>=8.0

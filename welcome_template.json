@@ -1,0 +1,6 @@
+{
+  "name": "Welcome Onboarding",
+  "subject": "Welcome to {{company}}, {{name}}!",
+  "is_html": true,
+  "body": "<html>\n<body style=\"font-family: Segoe UI, Arial, sans-serif; color: #1e293b; line-height: 1.6;\">\n  <h2 style=\"color: #2563eb;\">Hello {{name}},</h2>\n  <p>We are thrilled to welcome you in your role as <strong>{{role}}</strong> at <strong>{{company}}</strong>.</p>\n  <p>Your onboarding workspace is ready. Reply to this email if you need any assistance getting started.</p>\n  <hr style=\"border: none; border-top: 1px solid #e2e8f0; margin: 20px 0;\">\n  <p style=\"font-size: 12px; color: #64748b;\">Sent via Python SMTP Email Automation Studio</p>\n</body>\n</html>"
+}
